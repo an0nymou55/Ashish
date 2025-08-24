@@ -1,0 +1,20 @@
+{
+  "welcome": "مرحبًا بكم في المواقع المناسبة لمرضى الخرف",
+  "selectLanguage": "اختر اللغة",
+  "Speak welcome message": "تشغيل رسالة الترحيب صوتيًا",
+  "Add New Location": "إضافة موقع جديد",
+  "Name": "الاسم",
+  "Rating (1-5)": "التقييم (1-5)",
+  "Comments": "التعليقات",
+  "Upload Image": "تحميل صورة",
+  "Submitting...": "جاري الإرسال...",
+  "Submit": "إرسال",
+  "Failed to fetch locations": "فشل في جلب المواقع",
+  "Failed to submit location": "فشل في إرسال الموقع",
+  "Name is required": "الاسم مطلوب",
+  "Rating must be between 1 and 5": "يجب أن يكون التقييم بين 1 و 5",
+  "No locations found": "لا توجد مواقع",
+  "Existing Locations": "المواقع الحالية",
+  "Image of": "صورة لـ",
+  "Sorry, your browser does not support speech synthesis.": "عذراً، متصفحك لا يدعم تحويل النص إلى كلام."
+}

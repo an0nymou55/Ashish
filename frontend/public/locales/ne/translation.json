@@ -1,0 +1,20 @@
+{
+  "welcome": "डिमेन्सिया-मैत्री स्थानहरूमा स्वागत छ",
+  "selectLanguage": "भाषा छनौट गर्नुहोस्",
+  "Speak welcome message": "स्वागत सन्देश बोल्नुहोस्",
+  "Add New Location": "नयाँ स्थान थप्नुहोस्",
+  "Name": "नाम",
+  "Rating (1-5)": "रेटिंग (1-5)",
+  "Comments": "टिप्पणीहरू",
+  "Upload Image": "छवि अपलोड गर्नुहोस्",
+  "Submitting...": "पेश गरिँदैछ...",
+  "Submit": "पेश गर्नुहोस्",
+  "Failed to fetch locations": "स्थानहरू ल्याउन असफल",
+  "Failed to submit location": "स्थान पेश गर्न असफल",
+  "Name is required": "नाम आवश्यक छ",
+  "Rating must be between 1 and 5": "रेटिंग 1 देखि 5 बीचमा हुनुपर्छ",
+  "No locations found": "स्थानहरू फेला परेनन्",
+  "Existing Locations": "अवस्थित स्थानहरू",
+  "Image of": "को तस्वीर",
+  "Sorry, your browser does not support speech synthesis.": "माफ गर्नुहोस्, तपाईंको ब्राउजरले स्पीच सिन्थेसिस समर्थन गर्दैन।"
+}

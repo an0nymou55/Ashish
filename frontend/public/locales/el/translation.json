@@ -1,0 +1,20 @@
+{
+  "welcome": "Καλώς ήρθατε σε Τοποθεσίες Φιλικές προς την Άνοια",
+  "selectLanguage": "Επιλέξτε γλώσσα",
+  "Speak welcome message": "Αναπαραγωγή μηνύματος καλωσορίσματος",
+  "Add New Location": "Προσθήκη νέας τοποθεσίας",
+  "Name": "Όνομα",
+  "Rating (1-5)": "Βαθμολογία (1-5)",
+  "Comments": "Σχόλια",
+  "Upload Image": "Μεταφόρτωση εικόνας",
+  "Submitting...": "Υποβολή...",
+  "Submit": "Υποβολή",
+  "Failed to fetch locations": "Αποτυχία λήψης τοποθεσιών",
+  "Failed to submit location": "Αποτυχία υποβολής τοποθεσίας",
+  "Name is required": "Το όνομα είναι υποχρεωτικό",
+  "Rating must be between 1 and 5": "Η βαθμολογία πρέπει να είναι μεταξύ 1 και 5",
+  "No locations found": "Δεν βρέθηκαν τοποθεσίες",
+  "Existing Locations": "Υπάρχουσες τοποθεσίες",
+  "Image of": "Εικόνα του",
+  "Sorry, your browser does not support speech synthesis.": "Λυπούμαστε, ο περιηγητής σας δεν υποστηρίζει σύνθεση ομιλίας."
+}

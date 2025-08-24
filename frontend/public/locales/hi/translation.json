@@ -1,0 +1,20 @@
+{
+  "welcome": "डिमेंशिया-अनुकूल स्थानों में आपका स्वागत है",
+  "selectLanguage": "भाषा चुनें",
+  "Speak welcome message": "स्वागत संदेश बोलें",
+  "Add New Location": "नया स्थान जोड़ें",
+  "Name": "नाम",
+  "Rating (1-5)": "रेटिंग (1-5)",
+  "Comments": "टिप्पणियाँ",
+  "Upload Image": "छवि अपलोड करें",
+  "Submitting...": "सबमिट हो रहा है...",
+  "Submit": "सबमिट करें",
+  "Failed to fetch locations": "स्थान लाने में विफल",
+  "Failed to submit location": "स्थान सबमिट करने में विफल",
+  "Name is required": "नाम आवश्यक है",
+  "Rating must be between 1 and 5": "रेटिंग 1 से 5 के बीच होनी चाहिए",
+  "No locations found": "कोई स्थान नहीं मिला",
+  "Existing Locations": "मौजूदा स्थान",
+  "Image of": "की छवि",
+  "Sorry, your browser does not support speech synthesis.": "क्षमा करें, आपका ब्राउज़र स्पीच सिंथेसिस का समर्थन नहीं करता।"
+}

@@ -1,0 +1,20 @@
+{
+  "welcome": "Chào mừng đến với các địa điểm thân thiện với người mắc chứng mất trí",
+  "selectLanguage": "Chọn ngôn ngữ",
+  "Speak welcome message": "Phát lời chào mừng",
+  "Add New Location": "Thêm địa điểm mới",
+  "Name": "Tên",
+  "Rating (1-5)": "Đánh giá (1-5)",
+  "Comments": "Bình luận",
+  "Upload Image": "Tải ảnh lên",
+  "Submitting...": "Đang gửi...",
+  "Submit": "Gửi",
+  "Failed to fetch locations": "Không thể lấy địa điểm",
+  "Failed to submit location": "Gửi địa điểm thất bại",
+  "Name is required": "Tên là bắt buộc",
+  "Rating must be between 1 and 5": "Đánh giá phải từ 1 đến 5",
+  "No locations found": "Không tìm thấy địa điểm",
+  "Existing Locations": "Địa điểm hiện có",
+  "Image of": "Ảnh của",
+  "Sorry, your browser does not support speech synthesis.": "Xin lỗi, trình duyệt của bạn không hỗ trợ tổng hợp giọng nói."
+}

@@ -1,0 +1,20 @@
+{
+  "welcome": "歡迎來到適合認知障礙症患者的地點",
+  "selectLanguage": "選擇語言",
+  "Speak welcome message": "朗讀歡迎信息",
+  "Add New Location": "添加新地點",
+  "Name": "名稱",
+  "Rating (1-5)": "評分（1-5）",
+  "Comments": "評論",
+  "Upload Image": "上傳圖片",
+  "Submitting...": "提交中...",
+  "Submit": "提交",
+  "Failed to fetch locations": "獲取地點失敗",
+  "Failed to submit location": "提交地點失敗",
+  "Name is required": "名稱是必填項",
+  "Rating must be between 1 and 5": "評分必須在1到5之間",
+  "No locations found": "未找到地點",
+  "Existing Locations": "現有地點",
+  "Image of": "圖片",
+  "Sorry, your browser does not support speech synthesis.": "抱歉，您的瀏覽器不支持語音合成。"
+}

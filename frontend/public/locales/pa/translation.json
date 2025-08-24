@@ -1,0 +1,20 @@
+{
+  "welcome": "ਡਿਮੈਂਸ਼ੀਆ-ਅਨੁਕੂਲ ਸਥਾਨਾਂ ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ",
+  "selectLanguage": "ਭਾਸ਼ਾ ਚੁਣੋ",
+  "Speak welcome message": "ਸਵਾਗਤ ਸੰਦੇਸ਼ ਬੋਲੋ",
+  "Add New Location": "ਨਵੀਂ ਜਗ੍ਹਾ ਸ਼ਾਮਲ ਕਰੋ",
+  "Name": "ਨਾਂ",
+  "Rating (1-5)": "ਰੇਟਿੰਗ (1-5)",
+  "Comments": "ਟਿੱਪਣੀਆਂ",
+  "Upload Image": "ਛਵੀ ਅੱਪਲੋਡ ਕਰੋ",
+  "Submitting...": "ਜਮਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...",
+  "Submit": "ਜਮਾ ਕਰੋ",
+  "Failed to fetch locations": "ਸਥਾਨ ਲਿਆਉਣ ਵਿੱਚ ਅਸਫਲ",
+  "Failed to submit location": "ਸਥਾਨ ਜਮ੍ਹਾਂ ਕਰਨ ਵਿੱਚ ਅਸਫਲ",
+  "Name is required": "ਨਾਂ ਲਾਜ਼ਮੀ ਹੈ",
+  "Rating must be between 1 and 5": "ਰੇਟਿੰਗ 1 ਤੋਂ 5 ਦੇ ਵਿਚਕਾਰ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ",
+  "No locations found": "ਕੋਈ ਸਥਾਨ ਨਹੀਂ ਮਿਲਿਆ",
+  "Existing Locations": "ਮੌਜੂਦਾ ਸਥਾਨ",
+  "Image of": "ਦੀ ਤਸਵੀਰ",
+  "Sorry, your browser does not support speech synthesis.": "ਮਾਫ਼ ਕਰੋ, ਤੁਹਾਡਾ ਬ੍ਰਾਉਜ਼ਰ ਸਪੀਚ ਸਿੰਥੇਸਿਸ ਨੂੰ ਸਮਰਥਨ ਨਹੀਂ ਕਰਦਾ।"
+}

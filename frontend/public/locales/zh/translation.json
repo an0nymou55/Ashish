@@ -1,0 +1,21 @@
+{
+  "welcome": "欢迎来到适合痴呆症患者的地点",
+  "selectLanguage": "选择语言",
+  "Speak welcome message": "朗读欢迎信息",
+  "Add New Location": "添加新地点",
+  "Name": "名称",
+  "Rating (1-5)": "评分（1-5）",
+  "Comments": "评论",
+  "Upload Image": "上传图片",
+  "Submitting...": "提交中...",
+  "Submit": "提交",
+  "Failed to fetch locations": "获取地点失败",
+  "Failed to submit location": "提交地点失败",
+  "Name is required": "名称是必填项",
+  "Rating must be between 1 and 5": "评分必须在1到5之间",
+  "No locations found": "未找到地点",
+  "Existing Locations": "现有地点",
+  "Image of": "图片",
+  "Sorry, your browser does not support speech synthesis.": "抱歉，您的浏览器不支持语音合成。"
+}
+

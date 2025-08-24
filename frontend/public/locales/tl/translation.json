@@ -1,0 +1,20 @@
+{
+  "welcome": "Maligayang pagdating sa Mga Lokasyong Friendly sa Dementia",
+  "selectLanguage": "Piliin ang Wika",
+  "Speak welcome message": "Sabihin ang mensahe ng pagbati",
+  "Add New Location": "Magdagdag ng Bagong Lokasyon",
+  "Name": "Pangalan",
+  "Rating (1-5)": "Rating (1-5)",
+  "Comments": "Mga Komento",
+  "Upload Image": "Mag-upload ng Larawan",
+  "Submitting...": "Isinusumite...",
+  "Submit": "Isumite",
+  "Failed to fetch locations": "Nabigong kunin ang mga lokasyon",
+  "Failed to submit location": "Nabigong isumite ang lokasyon",
+  "Name is required": "Kinakailangan ang pangalan",
+  "Rating must be between 1 and 5": "Ang rating ay dapat nasa pagitan ng 1 at 5",
+  "No locations found": "Walang nahanap na lokasyon",
+  "Existing Locations": "Umiiral na Mga Lokasyon",
+  "Image of": "Larawan ng",
+  "Sorry, your browser does not support speech synthesis.": "Paumanhin, ang iyong browser ay hindi sumusuporta sa speech synthesis."
+}
